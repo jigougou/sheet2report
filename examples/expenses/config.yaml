@@ -1,0 +1,15 @@
+title: 费用报销月报
+date_col: 报销日期
+period: month
+top_n: 5
+metrics:
+  - col: 金额
+    agg: sum
+    unit: 元
+  - col: 报销人工号
+    agg: count
+    label: 笔数
+    unit: 笔
+dimensions:
+  - 部门
+  - 费用类型

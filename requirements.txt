@@ -1,0 +1,13 @@
+# Python 3.10+；pandas 3 / 较新 numpy、matplotlib 不支持 3.10，pip 会选兼容版本。
+pandas>=2.2.3,<4
+numpy>=1.26.4,<3
+openpyxl>=3.1.5,<4
+matplotlib>=3.8.4,<4
+python-docx>=1.1.2,<2
+Jinja2>=3.1.6,<4
+PyYAML>=6.0.2,<7
+fastapi>=0.115.6,<1
+starlette>=0.41.3,<2
+python-multipart>=0.0.20,<1
+httpx>=0.28.1,<1
+uvicorn>=0.30.6,<1

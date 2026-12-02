@@ -1,0 +1,7 @@
+target-version = "py310"
+
+[lint.per-file-ignores]
+# 验收文件由总指挥维护，调用后已有 returncode 断言。
+"tests/acceptance/test_s2r.py" = ["PLW1510"]
+# 保留已有测试原文；该规则只涉及导入块后的空行。
+"tests/test_web.py" = ["I001"]

@@ -1,0 +1,16 @@
+title: 门店销售月报
+date_col: 日期
+period: month
+top_n: 5
+metrics:
+  - col: 销售额
+    agg: sum
+    label: 销售额
+    unit: 元
+  - col: 销量
+    agg: sum
+    label: 销量
+    unit: 件
+dimensions:
+  - 门店
+  - 品类

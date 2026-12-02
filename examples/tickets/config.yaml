@@ -1,0 +1,20 @@
+title: 客服工单周报
+date_col: 创建时间
+period: week
+top_n: 5
+metrics:
+  - col: 创建时间
+    agg: count
+    label: 工单数
+    unit: 单
+  - col: 处理时长分钟
+    agg: mean
+    label: 平均处理时长
+    unit: 分钟
+  - col: 满意度1到5
+    agg: mean
+    label: 平均满意度
+    unit: 分
+dimensions:
+  - 渠道
+  - 问题分类
