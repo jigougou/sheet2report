@@ -11,14 +11,12 @@
 ## 效果截图
 
 > 运行下方命令后可得到 `report.docx`、`report.html`、趋势图与可逐项核对的 `facts.json`。
-> 截图待补；可直接打开生成的 HTML 查看实际效果，无需图片服务器。
+> 下图是示例销售表生成的 HTML 报告（数据为虚构），左为电脑宽度，右为手机宽度。
 
-<!-- 截图待补：docs/screenshot-report.png，截示例 Word 报告首页，含标题、指标表和销售趋势图。
-![Word 报告首页](docs/screenshot-report.png)
--->
-<!-- 截图待补：docs/screenshot-mobile.png，截手机宽度下的示例 HTML 报告，含趋势与门店排名。
-![手机 HTML 报告](docs/screenshot-mobile.png)
--->
+<p>
+  <img src="docs/screenshot-report.png" alt="HTML 报告：经营解读、指标表、门店与品类排名、趋势图" width="62%">
+  <img src="docs/screenshot-mobile.png" alt="手机宽度下的 HTML 报告" width="24%" align="top">
+</p>
 
 ## 快速开始（3 条命令）
 
@@ -152,7 +150,9 @@ uvicorn sheet2report.web:app --host 127.0.0.1 --port 8000
 ```
 
 浏览器打开 `http://127.0.0.1:8000`，上传文件并选择月报或周报，直接下载 ZIP。
-<!-- 截图待补：docs/screenshot-upload.png，截选择虚构销售样例后的上传页面，不显示本地目录或真实文件名。 -->
+
+![上传页面](docs/screenshot-upload.png)
+
 仅接收 `.xlsx/.xls/.csv`、最大 20 MiB；xlsx 解压数据最大 100 MiB。
 Web 使用内置示例列配置与本地模板；客户定制列配置可修改 `examples/config.yaml`。
 每次请求独立临时目录，文件名由服务生成，完成即清理，不保留上传文件。
